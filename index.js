@@ -1,0 +1,10 @@
+const SomaFunc = require ('./soma')
+const SubFunc = require ('./subtracao')
+const SubMult = require ('./multiplicacao')
+const SubDiv = require ('./divisao')
+
+console.log('Números base usados foi 2 e 3')
+console.log('O resultado da soma é:', SomaFunc(2,3))
+console.log('O resultado da subtração é:', SubFunc(2,3))
+console.log('O resultado da multiplicação é:', SubMult(2,3))
+console.log('O resultado da divisão é:', SubDiv(2,3))
