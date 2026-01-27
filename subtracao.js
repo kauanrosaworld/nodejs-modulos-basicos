@@ -1,5 +1,2 @@
-const subtracao = function(a, b) {
-    return a - b
-}
-
-module.exports = subtracao
+export const subtracao =(a,b) => a - b 
+     

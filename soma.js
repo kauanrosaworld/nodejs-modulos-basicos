@@ -1,6 +1,2 @@
-const soma = function(a, b) {
-    return a + b
-}
-
-module.exports = soma
-
+export const soma = (a,b) => a + b 
+    

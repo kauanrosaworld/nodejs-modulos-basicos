@@ -1,10 +1,14 @@
-const SomaFunc = require ('./soma')
-const SubFunc = require ('./subtracao')
-const SubMult = require ('./multiplicacao')
-const SubDiv = require ('./divisao')
+import {soma} from './soma.js'
+import {subtracao} from './subtracao.js'
+import {multiplicacao} from './multiplicacao.js'
+import {divisao} from './divisao.js'
 
-console.log('Números base usados foi 2 e 3')
-console.log('O resultado da soma é:', SomaFunc(2,3))
-console.log('O resultado da subtração é:', SubFunc(2,3))
-console.log('O resultado da multiplicação é:', SubMult(2,3))
-console.log('O resultado da divisão é:', SubDiv(2,3))
+const a = 2
+const b = 3
+
+console.log(`Números base utilizados: ${a} e ${b}`)
+
+console.log('O resultado da soma é:', soma(a,b))
+console.log('O resultado da subtração é:', subtracao(a,b))
+console.log('O resultado da multiplicação é:', multiplicacao(a,b))
+console.log('O resultado da divisão é:', divisao(a,b))

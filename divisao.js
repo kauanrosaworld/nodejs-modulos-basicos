@@ -1,5 +1,2 @@
-const divisao = function(a, b) {
-    return a / b
-}
-
-module.exports = divisao
+export const divisao = (a,b) => a / b
+  
